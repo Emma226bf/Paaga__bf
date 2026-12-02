@@ -1,6 +1,6 @@
 # paaga_apk
 
-A new Flutter project.
+Projet d'application medico-social plus axé sur la santé intime des femmes.
 
 ## Getting Started
 
